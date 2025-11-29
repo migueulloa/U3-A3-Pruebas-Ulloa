@@ -1,0 +1,11 @@
+(env) C:\Users\Migue\OneDrive\Documents\CUValles\7° Semestre\DBDW\juegos_orm>python -m unittest discover -v tests
+test_index_access (test_api.RoutesTestCase.test_index_access) ... ok
+test_profile_requires_login (test_api.RoutesTestCase.test_profile_requires_login) ... ok
+test_juego_creation (test_models.ModelTestCase.test_juego_creation) ... ok
+test_index_access (test_routes.RoutesTestCase.test_index_access) ... ok
+test_profile_requires_login (test_routes.RoutesTestCase.test_profile_requires_login) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.600s
+
+OK
